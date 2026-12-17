@@ -7,7 +7,7 @@
 // changes internal to the build tool that touch none of the above don't need a bump
 // major = year (16 bits), minor = month (8 bits), patch = rolls up with every update, resets to 0 when major/minor change (8 bits)
 #define BRAHMA_MAKE_VERSION(major, minor, patch) ((uint32_t) (((uint32_t) (major) << 16) | ((uint32_t) (minor) << 8) | (uint32_t) (patch)))
-#define BRAHMA_VERSION BRAHMA_MAKE_VERSION(2026, 12, 4)
+#define BRAHMA_VERSION BRAHMA_MAKE_VERSION(2026, 12, 5)
 
 // =============================================================================================================================
 // Warnings
