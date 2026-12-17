@@ -18,7 +18,7 @@ git push || exit /b 1
 
 tar -a -cf "%ZIP%" Brahma.h brahma.bat brahma.sh || exit /b 1
 
-git tag %VERSION% && git push origin %VERSION% && gh release create %VERSION% "%ZIP%" --title %VERSION%
+git tag %VERSION% && git push origin %VERSION% && gh release create %VERSION% "%ZIP%" --title %VERSION% --notes ""
 set "ERR=%errorlevel%"
 del "%ZIP%"
 exit /b %ERR%
