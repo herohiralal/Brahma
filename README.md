@@ -26,32 +26,21 @@ Brahma has been designed ground up with these guiding principles:
 
 ## QuickStart
 
-You need a C compiler for your host platform:
-
-- Windows: Visual Studio with the "Desktop development with C++" workload.
-- Linux: `gcc`, `g++` and `ar`.
-- macOS: the Xcode command line tools.
-
-Build a single file:
-```bat
-@REM for windows
-brahma.bat -quick main.c
-```
-or
-```sh
-# for osx/linux
-brahma.sh -quick main.c
-```
-
-The program goes to `Binaries/<platform>-<arch>-dbg/`, next to `main.c`. Temporary files go to `Intermediate/__Brahma/`. The build has debug info and no optimisation. It targets your host platform. Later builds only rebuild what changed.
-
-### Customise
-
-- To compile all `*.c`/`*.cpp` files in a given directory, pass that directory path instead of `main.c`
+- You need a C compiler for your host platform:
+  - Windows: Visual Studio with the "Desktop development with C++" workload.
+  - Linux: `gcc`, `g++` and `ar`.
+  - macOS: the Xcode command line tools.
+- Download `brahma-some-version.zip` from the [latest release](https://github.com/herohiralal/Brahma/releases/latest).
+- Extract it somewhere next to your project.
+- Build a single file using `brahma.bat -quick main.c` (Windows) or `brahma.sh -quick main.c` (OSX/Linux).
+  - The program goes to `Binaries/<platform>-<arch>-dbg/`, next to `main.c`.
+  - Temporary files go to `Intermediate/__Brahma/`.
+- Build every file in a directory using `brahma.bat -quick .` (Windows) or `brahma.sh -quick .` (OSX/Linux).
+  - This will compile all `*.c`/`*.cpp` files in the current directory.
 - See [args](#args) for more args. Some examples:
   - Release Build: add `-optimised -nodebuginfo` args.
   - Change Output Dir: `-out <dir>` or `-intermediate_output <dir>` args.
-- For larger projects, split your code into libraries. See [How do I modularise my code?](.docs/modularise-code.md).
+- For larger projects, [split your code into libraries](.docs/modularise-code.md).
 
 ## How do I...
 
